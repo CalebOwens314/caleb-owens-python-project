@@ -1,7 +1,7 @@
-"""app_yourname.py - Project script.
+"""app_caleb_owens.py - Project script.
 
-Author: Your Name or Alias
-Date: 2026-01
+Author: Caleb Owens
+Date: 2026-01-17
 
   Practice key Python skills related to:
     - imports
@@ -17,15 +17,6 @@ Date: 2026-01
 OBS:
   This is your file to practice and customize.
   Find the TODO comments, and as you complete each task, remove the TODO note.
-
-TODO: Change the Author line of the docstring above to your name or alias.
-
-TODO: RENAME this file from app_yourname.py to something
-      that includes your name or alias, e.g., app_stellar_analytics.py.
-
-TODO: Update the opening line of the docstring above to match the new file name.
-
-TODO: Update the associated `uv run python` command in the README.md file.
 
 """
 
@@ -56,22 +47,20 @@ MY_ANALYTICS_COMPANY: Final[str] = "DataFun Analytics"
 MY_EMPLOYEE_COUNT: Final[int] = 150
 
 # See the other file for examples.
-# TODO: Declare and initialize a string (str) variable of your choice below:
-
-
-# TODO: Declare and initialize an integer (int) variable of your choice below:
-
-
-# TODO: Declare and initialize a float (float) variable of your choice below:
-
-
-# TODO: Declare and initialize a boolean (bool) variable of your choice (True or False) below:
-
+TUTORING_COURSE_NAME: Final[str] = "Advanced PSAT Tutoring, 10th Grade"
+COURSE_NUMBER: Final[int] = 12
+HOMEWORK_HOURS_PER_WEEK: Final[float] = 8.0
+IS_NEW_STUDENT: Final[bool] = False
 
 # TODO: Declare and initialize a list of strings (list[str]) variable of your choice below:
 # REQ: Strings must be in quotes and items are separated by commas,
 # REQ: The list is wrapped in square brackets. (See the other file for examples.)
-
+USEFUL_SKILLS: Final[list[str]] = [
+    "consistent practice",
+    "time management",
+    "effective communication",
+    "problem-solving",
+]
 
 # === DECLARE A FUNCTION TO FORMAT THE INFORMATION ===
 
@@ -83,20 +72,14 @@ def get_summary() -> str:
 
     Returns: - a formatted multi-line string (starts with f and wrapped in triple quotes).
     """
-    # TODO: Create and return a multi-line f-string (triple-quoted) that includes
-    # all of the global variables you declared above, each on its own line,
-    # labeled clearly with descriptive text.
-    # See the other file for an example. Remember to start the string with an f!
+
     summary: str = f"""
     Custom Information:
-        Company name: {MY_ANALYTICS_COMPANY}
-        Employee count: {MY_EMPLOYEE_COUNT}
-        TODO: Add your other global variables below:
-
-
-
-
-
+        Tutoring Course Name: {TUTORING_COURSE_NAME}
+        Course Number: {COURSE_NUMBER}
+        Homework Hours Per Week: {HOMEWORK_HOURS_PER_WEEK}
+        Is New Student: {IS_NEW_STUDENT}
+        Useful Skills: {USEFUL_SKILLS}
     """
 
     LOG.info("Generated formatted multi-line SUMMARY string.")
